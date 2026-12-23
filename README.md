@@ -2,7 +2,7 @@
 
 ## What it is
 
-A C++17 in-memory key-value store with LRU eviction (`KVStore` in `kv_store.hpp`) and an interactive line-based CLI (`main.cpp`). `list.hpp` contains the standalone `RecencyList` exercised by `test_list.cpp`.
+A C++17 in-memory key-value store with LRU eviction (`KVStore` in `kv_store.hpp`) and an interactive line-based CLI (`main.cpp`).
 
 ## Build
 
@@ -65,7 +65,7 @@ Total memory usage is O(capacity). Hash table operations are O(n) in the worst c
 make test
 ```
 
-Builds and runs `test_list` and `test_kv`.
+Builds and runs `test_kv`.
 
 Memory error check (macOS `clang++`):
 
