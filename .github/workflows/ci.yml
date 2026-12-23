@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: make CXX=g++
+      - name: Test
+        run: make CXX=g++ test
+      - name: ASan + UBSan
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Wpedantic -fsanitize=address,undefined test_kv.cpp -o test_kv_asan
+          ./test_kv_asan
