@@ -1,0 +1,9 @@
+kv_store
+main
+test_list
+test_kv
+test_kv_asan
+test_kv_plain
+benchmark
+*.dSYM/
+.DS_Store
